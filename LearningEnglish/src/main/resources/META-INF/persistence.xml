@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+  <!-- Define Persistence Unit -->
+  <persistence-unit name="my_persistence_unit">
+    <class>com.th.pojo.UserWritingAnswers</class>
+    <class>com.th.pojo.Vocabularies</class>
+    <class>com.th.pojo.UserAnswers</class>
+    <class>com.th.pojo.CategoryTypes</class>
+    <class>com.th.pojo.Users</class>
+    <class>com.th.pojo.Payments</class>
+    <class>com.th.pojo.VipPackages</class>
+    <class>com.th.pojo.Categories</class>
+    <class>com.th.pojo.PracticeSessions</class>
+    <class>com.th.pojo.ProgressTrackers</class>
+    <class>com.th.pojo.UserSpeakingAnswers</class>
+    <class>com.th.pojo.SectionTypes</class>
+    <class>com.th.pojo.Sections</class>
+    <class>com.th.pojo.StudyPlans</class>
+    <class>com.th.pojo.UserVips</class>
+    <class>com.th.pojo.LessonTypes</class>
+    <class>com.th.pojo.Lessons</class>
+  </persistence-unit>
+</persistence>
